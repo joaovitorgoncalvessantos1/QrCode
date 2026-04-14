@@ -74,6 +74,6 @@ downloadBtn.addEventListener("click", async () => {
     URL.revokeObjectURL(blobUrl);
   } catch (error) {
     console.error(error);
-    alert("Erro ao baixar imagem 😢");
+    alert("Erro ao baixar imagem ");
   }
 });
