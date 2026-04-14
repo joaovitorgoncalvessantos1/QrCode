@@ -1,28 +1,60 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gerador de Qr <Code></Code></title>
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>QR Generator | Gerador de QR Code Online</title>
+
+  <!-- SEO -->
+  <meta
+    name="description"
+    content="Gere QR Codes de forma rápida, gratuita e moderna. Crie códigos QR para links, textos e muito mais em segundos."
+  />
+  <meta name="author" content="João Vitor Gonçalves" />
+  <meta name="keywords" content="QR Code, gerador de QR Code, QR Code online, QR Code grátis" />
+
+  <!-- Open Graph (quando compartilhar link) -->
+  <meta property="og:title" content="QR Generator" />
+  <meta property="og:description" content="Crie QR Codes de forma rápida e moderna em segundos." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="img/preview.png" />
+
+  <link rel="icon" href="./img/favicon.png" type="image/x-icon" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+
+  <script src="js/script.js" defer></script>
 </head>
-<body>
+  <body>
     <div class="container">
-        <header id="qr-header">
-          <h1>Gerador de QR Code</h1>
-          <p>Insira uma URL ou texto, para criar um QR Code</p>
-        </header>
-        <div id="qr-form">
-          <input type="text" placeholder="Digite a URL ou texto..." />
-          <button>Gerar QR Code</button>
-        </div>
-        <div id="qr-code">
-          <img src="img/qrcode.png" alt="QR Code" />
-        </div>
+      <header id="qr-header">
+        <h1>QR Generator</h1>
+        <p>Insira uma URL ou texto para criar um QR Code</p>
+      </header>
+
+      
+      <div class="qr-form">
+        <input
+          id="qrInput"
+          type="text"
+          placeholder="Digite a URL ou texto..."
+        />
+
+        <button id="generateBtn">Gerar QR Code</button>
       </div>
-</body>
+
+      <div id="qr-code">
+        <img id="qrImage" src="" alt="QR Code gerado" />
+
+        <button class="botao" id="downloadBtn">Baixar QR Code</button>
+      </div>
+    </div>
+  </body>
 </html>
